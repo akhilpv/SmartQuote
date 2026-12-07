@@ -1,0 +1,7 @@
+{
+  "name": "SmartQuote",
+  "description": "Professional quotation builder, CPQ cost estimator, and client proposal portal with digital approval and margin tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
